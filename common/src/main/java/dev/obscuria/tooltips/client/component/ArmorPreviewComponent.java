@@ -29,8 +29,8 @@ public record ArmorPreviewComponent(ArmorStand armorStand) implements ClientTool
         graphics.drawManaged(() -> {
             final var widthOffset = Math.round(getWidth(font) * 0.46);
             graphics.pose().translate(x + widthOffset - 2, y + 57, 500f);
-            graphics.pose().scale(-30, -30, 30);
-            graphics.pose().mulPose(Axis.XP.rotationDegrees(25));
+            graphics.pose().scale(-30, -30, -30);
+            graphics.pose().mulPose(Axis.XP.rotationDegrees(-25));
             graphics.pose().mulPose(Axis.YP.rotationDegrees((float) (System.currentTimeMillis() / 1000.0 % 360.0) * 20f));
             Lighting.setupForEntityInInventory();
             final var dispatcher = Minecraft.getInstance().getEntityRenderDispatcher();
